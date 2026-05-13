@@ -1,2 +1,2 @@
 # constitution
-A set of agents debating and coming with a solution for a problem
+A set of agents debating and coming up with a solution for a problem
